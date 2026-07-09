@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Grid5826287.Grid"
+             Title="Grid">
+    <VerticalStackLayout>
+        <Grid RowSpacing="6" ColumnSpacing="6">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="100"></RowDefinition>
+                <RowDefinition Height="100"></RowDefinition>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+
+            <ImageButton Source="ejemplo4.png" Grid.Row="0" Grid.Column="0" Aspect="AspectFill"/>
+            <ImageButton Source="ejemplo4.png" Grid.Row="0" Grid.Column="1" Aspect="AspectFill"/>
+            <ImageButton Source="ejemplo4.png" Grid.Row="1" Grid.Column="0" Aspect="AspectFill"/>
+            <ImageButton Source="ejemplo4.png" Grid.Row="1" Grid.Column="1" Aspect="AspectFill"/>
+
+        </Grid>
+    </VerticalStackLayout>
+</ContentPage>
